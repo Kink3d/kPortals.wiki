@@ -49,4 +49,5 @@ _Physics raycast based occlusion test._
 Finally all renderers that passed occlusion tests per-ray are accumulated and stored in the serialized data for this volume. Steps 3 through 7 are repeated for every volume in the lowest subdivision level, then the data is stored.
 
 ![alt text](https://github.com/Kink3d/SimpleCulling/blob/master/Images/07.png?raw=true)
+
 _Component editor GUI._
