@@ -1,6 +1,13 @@
 #### BACK > [Home](https://github.com/Kink3d/kPortals/wiki)
 ---
 
+## Welcome to the kPortals!
+
+This page explains how the functionality behind kPortals works.
+
+![alt text](https://github.com/Kink3d/SimpleCulling/blob/master/Source/Images/Diagram00.png?raw=true)
+_Data diagram for kPortals._
+
 ### 1) Generate Volumes
 
 The stage has three methods; Manual, Automatic and Hybrid 
