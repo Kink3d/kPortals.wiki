@@ -10,11 +10,10 @@ kPortals is a pre-calculated Portal visibility system. It offers Manual, Automat
 - Multiple Volume generation modes.
 - Define Occluders by manual placement and/or static flags. 
 - Define Occludees by static flags.
-- PortalAgents allow multiple positions for calculating runtime visibility.
+- 'PortalAgent' allows defining multiple positions for calculating runtime visibility.
 - Multiple debug views and statistics for bake data.
 
 ## Contents
-- [Development Status](https://github.com/Kink3d/SimpleCulling/wiki/Development-Status)
-- [Bake Method](https://github.com/Kink3d/SimpleCulling/wiki/Bake-Method)
-- [Runtime Method](https://github.com/Kink3d/SimpleCulling/wiki/Runtime-Method)
-- [Performance Metrics](https://github.com/Kink3d/SimpleCulling/wiki/Performance-Metrics)
+- [Getting started](https://github.com/Kink3d/kPortals/wiki/Getting-Started)
+- [Scripting API](https://github.com/Kink3d/kPortals/wiki/Scripting-API)
+- [How it works](https://github.com/Kink3d/kPortals/wiki/How-It-Works)
