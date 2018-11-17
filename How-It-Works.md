@@ -16,7 +16,7 @@ _Automatic Volume generation._
 Next the **Portal System** filters all the renderers in the scene by the **Occludee Static** flag. It also collects any user defined **Port Occluders** in the scene. From this information the **Portal System** generates a collection of serialized occluder data. Later, during the bake process, The **Portal System** then generates temporary mesh renderers based on these occluder objects to test for occlusion. These are then discarded.
 
 ![alt text](https://github.com/Kink3d/SimpleCulling/blob/master/Source/Images/HowItWorks02.png?raw=true)
-_Generated Occluder proxy geometry._
+_Visualization of different types of Occluder data._
 
 ### 3) Generate Rays
 
