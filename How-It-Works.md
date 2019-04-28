@@ -1,7 +1,7 @@
 #### BACK > [Home](https://github.com/Kink3d/kPortals/wiki)
 ---
 
-## Welcome to the kPortals!
+## Welcome to kPortals!
 
 This page explains how the functionality behind kPortals works.
 
